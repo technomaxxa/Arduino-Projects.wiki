@@ -27,9 +27,9 @@ This wiki provides an overview of all projects in this repository.
 - Fully documented `.ino` source code
 
 **Resources:**
-- [v1.0 Schematic](https://github.com/technomaxxa/Arduino-Projects/blob/main/16_channel_Arduino_Nano_Chaser/16channelchasernanov1/schematics.png)
-- [v2.0 Schematic](https://github.com/technomaxxa/Arduino-Projects/blob/main/16_channel_Arduino_Nano_Chaser/16channelchasernanov2/schematics.png)
-- [v3.0 Schematic](https://github.com/technomaxxa/Arduino-Projects/blob/main/16_channel_Arduino_Nano_Chaser/16channelchasernanov3/schematics.png)
+- [v1.0 ](https://github.com/technomaxxa/Arduino-Projects/blob/main/16_channel_Arduino_Nano_Chaser/16channelchasernanov1)
+- [v2.0 ](https://github.com/technomaxxa/Arduino-Projects/blob/main/16_channel_Arduino_Nano_Chaser/16channelchasernanov2)
+- [v3.0 ](https://github.com/technomaxxa/Arduino-Projects/blob/main/16_channel_Arduino_Nano_Chaser/16channelchasernanov3)
 
 ---
 
