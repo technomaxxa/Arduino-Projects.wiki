@@ -57,8 +57,6 @@ Arduino-Projects/
 │  └─ Required_Libraries/
 └─ README.md
 
----
-
 
 
 ## 🛠 Recommendations
