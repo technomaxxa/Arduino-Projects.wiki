@@ -42,7 +42,7 @@ This wiki provides an overview of all projects in this repository.
 - Supports gesture control with custom firmware
 - Pre-configured libraries included
 
----
+
 
 ## 📁 Folder Structure
 
