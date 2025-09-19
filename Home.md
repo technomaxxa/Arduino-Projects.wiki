@@ -48,17 +48,18 @@ This wiki provides an overview of all projects in this repository.
 
 Arduino-Projects/
 ├─ 16_channel_Arduino_Nano_Chaser/
-│ ├─ 16channelchasernanov1/
-│ ├─ 16channelchasernanov2/
-│ └─ 16channelchasernanov3/
+│  ├─ 16channelchasernanov1/
+│  ├─ 16channelchasernanov2/
+│  └─ 16channelchasernanov3/
 ├─ AirMouseesp32/
-│ ├─ AirMouseesp32.ino
-│ ├─ schematics.png
-│ └─ Required_Libraries/
+│  ├─ AirMouseesp32.ino
+│  ├─ schematics.png
+│  └─ Required_Libraries/
 └─ README.md
 
-
 ---
+
+
 
 ## 🛠 Recommendations
 - Use **Arduino IDE 1.8.19 or newer**
